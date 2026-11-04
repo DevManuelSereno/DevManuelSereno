@@ -10,17 +10,6 @@ Sou um desenvolvedor Frontend apaixonado por tecnologia e por criar interfaces d
 
 ---
 
-<div align="center"> 
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=DevManuelSereno&show_icons=true&count_private=true&hide_border=true&title_color=0077B5&icon_color=0077B5&text_color=c9d1d9&bg_color=0d1117&theme=dracula" alt="Estatísticas de Manuel Sereno no GitHub" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevManuelSereno&layout=compact&hide_border=true&title_color=0077B5&text_color=c9d1d9&bg_color=0d1117&theme=dracula" />
-</div>
-
-<div align="center" valing="top">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DevManuelSereno&bg_color=0d1117&color=0077B5&line=0077B5&point=0077B5&area=true&hide_border=true" alt="Gráfico de atividade de Manuel Sereno"/>
-</div>
-
----
-
 ### 💻 Habilidades e Tecnologias
 
 <div align="center">
